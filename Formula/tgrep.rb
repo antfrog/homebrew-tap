@@ -4,7 +4,7 @@
 class Tgrep < Formula
   desc "Search documentation and compare translations side by side"
   homepage "https://github.com/antfrog/tgrep"
-  version "0.1.2"
+  version "0.1.3"
   license "MIT"
 
   on_macos do
@@ -12,22 +12,22 @@ class Tgrep < Formula
 
     on_arm do
       url "https://github.com/antfrog/tgrep/releases/download/v#{version}/tgrep-darwin-arm64.tar.gz"
-      sha256 "bc0ae38dc4b8103ac9a932b5bd10607e2a927e1f95519723eadd2920e3e88427"
+      sha256 "3ae1ee8393cf7b6a78962a5c986f4e61ad8897a51bec75057ada24957b9961fc"
     end
     on_intel do
       url "https://github.com/antfrog/tgrep/releases/download/v#{version}/tgrep-darwin-amd64.tar.gz"
-      sha256 "d0410c3f4c21e64921ef39d2afe3304b502fc6568356cbbcb7ca6dbb912b506b"
+      sha256 "51cb598863bf02d5b18a2411481743a8b87775ee2ed610e14c2927c8e14772b9"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/antfrog/tgrep/releases/download/v#{version}/tgrep-linux-arm64.tar.gz"
-      sha256 "19126797e0809de879fc588ba2e15d8e1d0bfb5cd78d71dc870198169a27fb02"
+      sha256 "91efe63b02da052a154f5fa7e753195be9928c8d37634a8a862bbf24273f0c02"
     end
     on_intel do
       url "https://github.com/antfrog/tgrep/releases/download/v#{version}/tgrep-linux-amd64.tar.gz"
-      sha256 "7cfd506e3b9201a8d194559bd494aefdc297ed78fa263af69da82288245e23d2"
+      sha256 "75e3f7721926f46547d4b0f8c17529501f116931479518af79bd365deede1059"
     end
   end
 
